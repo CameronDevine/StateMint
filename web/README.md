@@ -1,7 +1,7 @@
 ## Web Interface
 
 The web interface lets students and others use StateMint without installing anything.
-It is running at [ricopic.one/statemint](https://ricopic.one/statemint/).
+It is running at [statemint.stmartin.edu](https://statemint.stmartin.edu/), served by GitHub Pages from [StateMint/StateMint.github.io](https://github.com/StateMint/StateMint.github.io); ricopic.one/statemint/ redirects there.
 
 ### How it works
 
@@ -19,6 +19,6 @@ make site
 
 builds the site into `build/`: the contents of `HTML/` plus the package's `__init__.py`, `StateMint.py` and `web.py` under `assets/py/StateMint/`, cache-busted with the package version.
 `make serve` builds it and serves it at http://localhost:8000.
-To publish, copy `build/` to any static host; ricopic.one serves it from a Django app (`statemint/` in the homepage repository).
+It can be copied to any static host. `deploy-pages.sh` publishes it to statemint.stmartin.edu (see [RELEASING.md](../RELEASING.md)).
 
 Until version 3 the computation ran in an AWS Lambda function behind API Gateway; that code is in the history (`web/aws`, version 2.1.1).

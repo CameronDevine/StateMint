@@ -448,7 +448,7 @@ The inductor is dependent, but no input derivative appears, so $E$ and $F$ are z
 ### Web Interface
 
 The web interface is by far the easiest method to perform this algebra,
-[ricopic.one/statemint](https://ricopic.one/statemint/?open=tutorial); this link opens it with the example's equations entered.
+[statemint.stmartin.edu](https://statemint.stmartin.edu/?open=tutorial); this link opens it with the example's equations entered.
 This interface allows the equations to be entered and the result found without the need to install software.
 The result can be shown as equations or as LaTeX, MATLAB, Mathematica or Python code.
 A system can be saved in the browser, or downloaded as an `.rnd` file and uploaded later.

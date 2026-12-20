@@ -14,7 +14,7 @@ See the [changelog](CHANGELOG.md) for what is new in version 3.
 
 ### Web Interface
 
-The [web interface](https://ricopic.one/statemint/) needs no installation: it runs the Python package in the browser with [Pyodide](https://pyodide.org).
+The [web interface](https://statemint.stmartin.edu/) needs no installation: it runs the Python package in the browser with [Pyodide](https://pyodide.org).
 Systems can be saved in the browser, downloaded as `.rnd` files, or shared as links.
 The [web](web) directory holds its source.
 

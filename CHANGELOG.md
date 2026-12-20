@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Web interface
+- One site: https://statemint.stmartin.edu. https://ricopic.one/statemint/
+  now redirects there, keeping the path and query, so `?open=` links work.
+- The `mrpotatohead` and `quadrilateral` systems match the System Dynamics
+  notes' current versions.
+
 ## 3.0.0 (2026-11-09)
 
 ### Python package
